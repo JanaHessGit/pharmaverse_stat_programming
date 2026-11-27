@@ -1,8 +1,4 @@
-# ADS Programmer Coding Assessment – Jana Heß
-
-Solutions to the coding assessment for the **Senior Analytical Data Science
-(ADS) Programmer** position at Roche, written in R with the
-[pharmaverse](https://pharmaverse.org/) packages.
+# Pharmaverse CDISC Exploration
 
 
 | Question | Topic | Main packages | Folder |
