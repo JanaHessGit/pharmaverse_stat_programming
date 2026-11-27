@@ -103,12 +103,6 @@ Assumptions and data observations are documented in each folder's README.
 Run with R 4.6.0. The exact R and package versions of each run are recorded
 in the session information of the log files.
 
-## Screen Capture Video
-
-The file JanaHess_ScreenRecording_ExplainWork_2Minutes.mov is a video where 
-I recorded a brief walkthrough of my repository in 2 minutes. I explained my
-approach, design decisions and what I learned.
-
 ## Use of AI tools
 
 AI assistants (GitHub Copilot, Claude) were used to draft parts of the code, documentation and
