@@ -4,6 +4,7 @@ Solutions to the coding assessment for the **Senior Analytical Data Science
 (ADS) Programmer** position at Roche, written in R with the
 [pharmaverse](https://pharmaverse.org/) packages.
 
+
 | Question | Topic | Main packages | Folder |
 |---|---|---|---|
 | 1 | SDTM DS (Disposition) domain from raw eCRF data | {sdtm.oak} | [`question_1_sdtm/`](question_1_sdtm/) |
